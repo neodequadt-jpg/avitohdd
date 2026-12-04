@@ -1,0 +1,9 @@
+Avito HDD Parser - Instructions
+1. Open Avito in Mozilla browser
+2. Search: HDD (Жесткий диск) or "жесткий диск"
+3. Scroll down to load listings
+4. Save page as HTML:
+   - Menu (three dots) → Share → Save page as HTML
+5. Save file as avito_search.html in ~/avitohdd/
+6. Run parser:
+   python3 parser.py -f avito_search.html

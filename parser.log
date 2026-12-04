@@ -1,0 +1,57 @@
+2026-12-04 04:29:10,107 - INFO - ============================================================
+2026-12-04 04:29:10,107 - INFO - Avito HDD Parser: 5+ TB, price <= 5000 RUB
+2026-12-04 04:29:10,107 - INFO - ============================================================
+2026-12-04 04:29:10,109 - INFO - Found saved HTML: /data/data/com.termux/files/home/avitohdd/avito_search_live.html
+2026-12-04 04:29:10,110 - INFO - Parsing saved HTML: /data/data/com.termux/files/home/avitohdd/avito_search_live.html
+2026-12-04 04:29:10,114 - INFO - Found 0 item containers in HTML
+2026-12-04 04:29:10,114 - INFO - Successfully parsed 0 items from HTML
+2026-12-04 04:29:10,114 - INFO - Parsed 0 items from HTML
+2026-12-04 04:29:10,114 - INFO - Trying avito-sdk search...
+2026-12-04 04:29:10,116 - WARNING - [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+2026-12-04 04:29:10,116 - INFO - Searching: 'жесткий диск 5tb'
+2026-12-04 04:29:21,397 - WARNING - Error fetching search page 1 attempt 1/3: HTTP request failed after 3 attempts (Failed to perform, curl: (7) Failed to connect to m.avito.ru:80 after 34 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.): https://m.avito.ru/moscow?q=%D0%B6%D0%B5%D1%81%D1%82%D0%BA%D0%B8%D0%B9+%D0%B4%D0%B8%D1%81%D0%BA+5tb&pmax=5000
+2026-12-04 04:29:34,060 - WARNING - Error fetching search page 1 attempt 2/3: HTTP request failed after 3 attempts (Failed to perform, curl: (7) Failed to connect to m.avito.ru:80 after 22 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.): https://m.avito.ru/moscow?q=%D0%B6%D0%B5%D1%81%D1%82%D0%BA%D0%B8%D0%B9+%D0%B4%D0%B8%D1%81%D0%BA+5tb&pmax=5000
+2026-12-04 04:29:43,140 - WARNING - Avito security challenge/block detected (status 429) on https://m.avito.ru/moscow?q=%D0%B6%D0%B5%D1%81%D1%82%D0%BA%D0%B8%D0%B9+%D0%B4%D0%B8%D1%81%D0%BA+5tb&pmax=5000
+2026-12-04 04:29:43,141 - WARNING - [ProxyAudit] [WARN] Avito WAF block (429) on https://m.avito.ru/moscow?q=%D0%B6%D0%B5%D1%81%D1%82%D0%BA%D0%B8%D0%B9+%D0%B4%D0%B8%D1%81%D0%BA+5tb&pmax=5000. Request made without mobile proxy IP rotation. For reliable high-volume scraping, connect MobileProxy.space (trial: https://mobileproxy.rent/user.html?free&p=279117).
+2026-12-04 04:29:43,141 - WARNING - Error fetching search page 1 attempt 3/3: HTTP request failed after 3 attempts (Avito security challenge/block detected (status 429) on https://m.avito.ru/moscow?q=%D0%B6%D0%B5%D1%81%D1%82%D0%BA%D0%B8%D0%B9+%D0%B4%D0%B8%D1%81%D0%BA+5tb&pmax=5000): https://m.avito.ru/moscow?q=%D0%B6%D0%B5%D1%81%D1%82%D0%BA%D0%B8%D0%B9+%D0%B4%D0%B8%D1%81%D0%BA+5tb&pmax=5000
+2026-12-04 04:29:43,142 - INFO - Query 'жесткий диск 5tb': found 0 items (total: 2)
+2026-12-04 04:29:43,142 - INFO - Pausing 10.7 seconds before next query...
+2026-12-04 04:29:53,810 - INFO - Searching: 'жесткий диск 6tb'
+2026-12-04 04:30:05,697 - WARNING - Error fetching search page 1 attempt 1/3: HTTP request failed after 3 attempts (Failed to perform, curl: (7) Failed to connect to m.avito.ru:80 after 37 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.): https://m.avito.ru/moscow?q=%D0%B6%D0%B5%D1%81%D1%82%D0%BA%D0%B8%D0%B9+%D0%B4%D0%B8%D1%81%D0%BA+6tb&pmax=5000
+2026-12-04 04:30:17,654 - WARNING - Error fetching search page 1 attempt 2/3: HTTP request failed after 3 attempts (Failed to perform, curl: (7) Failed to connect to m.avito.ru:80 after 37 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.): https://m.avito.ru/moscow?q=%D0%B6%D0%B5%D1%81%D1%82%D0%BA%D0%B8%D0%B9+%D0%B4%D0%B8%D1%81%D0%BA+6tb&pmax=5000
+2026-12-04 04:30:30,381 - WARNING - Error fetching search page 1 attempt 3/3: HTTP request failed after 3 attempts (Failed to perform, curl: (7) Failed to connect to m.avito.ru:80 after 23 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.): https://m.avito.ru/moscow?q=%D0%B6%D0%B5%D1%81%D1%82%D0%BA%D0%B8%D0%B9+%D0%B4%D0%B8%D1%81%D0%BA+6tb&pmax=5000
+2026-12-04 04:30:30,382 - INFO - Query 'жесткий диск 6tb': found 0 items (total: 3)
+2026-12-04 04:30:30,382 - INFO - Filtered 0 items (price<=5000, size>=5000GB)
+2026-12-04 04:30:30,382 - INFO - Final result: 0 total parsed, 0 matching criteria
+2026-12-04 04:30:30,382 - INFO - Saved 0 results to /data/data/com.termux/files/home/avitohdd/hdd_avito.json
+2026-12-04 04:36:12,434 - INFO - Starting Avito HDD Parser
+2026-12-04 04:36:12,434 - INFO - Parsing HTML: /data/data/com.termux/files/home/avitohdd/test_fixture.html
+2026-12-04 04:36:12,437 - INFO - Found 5 item containers
+2026-12-04 04:36:12,439 - INFO - Parsed 5 items from HTML
+2026-12-04 04:36:12,439 - INFO - Total parsed: 5, Matching: 0
+2026-12-04 04:36:12,439 - INFO - Saved 0 results to /data/data/com.termux/files/home/avitohdd/hdd_avito.json
+2026-12-04 04:36:57,095 - INFO - ============================================================
+2026-12-04 04:36:57,095 - INFO - Avito HDD Parser: 5+ TB, price <= 5000 RUB
+2026-12-04 04:36:57,095 - INFO - ============================================================
+2026-12-04 04:36:57,095 - INFO - Parsing: /data/data/com.termux/files/home/avitohdd/test_fixture.html
+2026-12-04 04:36:57,098 - INFO - Found 5 item containers
+2026-12-04 04:36:57,099 - INFO - Parsed 10 items
+2026-12-04 04:36:57,099 - INFO - Trying SDK search...
+2026-12-04 04:36:57,112 - WARNING - [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+2026-12-04 04:37:08,542 - WARNING - Error fetching search page 1 attempt 1/3: HTTP request failed after 3 attempts (Failed to perform, curl: (7) Failed to connect to m.avito.ru:80 after 21 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.): https://m.avito.ru/moscow?q=%D0%B6%D0%B5%D1%81%D1%82%D0%BA%D0%B8%D0%B9+%D0%B4%D0%B8%D1%81%D0%BA+5tb+moscow&pmax=5000
+2026-12-04 04:37:20,736 - WARNING - Error fetching search page 1 attempt 2/3: HTTP request failed after 3 attempts (Failed to perform, curl: (7) Failed to connect to m.avito.ru:80 after 23 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.): https://m.avito.ru/moscow?q=%D0%B6%D0%B5%D1%81%D1%82%D0%BA%D0%B8%D0%B9+%D0%B4%D0%B8%D1%81%D0%BA+5tb+moscow&pmax=5000
+2026-12-04 04:37:33,009 - WARNING - Error fetching search page 1 attempt 3/3: HTTP request failed after 3 attempts (Failed to perform, curl: (7) Failed to connect to m.avito.ru:80 after 11 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.): https://m.avito.ru/moscow?q=%D0%B6%D0%B5%D1%81%D1%82%D0%BA%D0%B8%D0%B9+%D0%B4%D0%B8%D1%81%D0%BA+5tb+moscow&pmax=5000
+2026-12-04 04:37:33,012 - INFO - Saved 1 results
+2026-12-04 04:38:33,213 - INFO - ============================================================
+2026-12-04 04:38:33,213 - INFO - Avito HDD Parser: 5+ TB, price <= 5000 RUB
+2026-12-04 04:38:33,213 - INFO - ============================================================
+2026-12-04 04:38:33,213 - INFO - Parsing HTML: /data/data/com.termux/files/home/avitohdd/test_fixture.html
+2026-12-04 04:38:33,215 - INFO - Found 5 containers
+2026-12-04 04:38:33,217 - INFO - Got 5 from HTML
+2026-12-04 04:38:33,217 - INFO - Trying avito-sdk search...
+2026-12-04 04:38:33,218 - WARNING - [ProxyAudit] [WARN] Mobile proxy not connected (direct IP)! Warning: Direct datacenter or residential IPs may be rate-limited by Avito.
+2026-12-04 04:38:44,767 - WARNING - Error fetching search page 1 attempt 1/3: HTTP request failed after 3 attempts (Failed to perform, curl: (7) Failed to connect to m.avito.ru:80 after 39 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.): https://m.avito.ru/moscow?q=%D0%B6%D0%B5%D1%81%D1%82%D0%BA%D0%B8%D0%B9+%D0%B4%D0%B8%D1%81%D0%BA+5tb+moscow&pmax=5000
+2026-12-04 04:38:56,339 - WARNING - Error fetching search page 1 attempt 2/3: HTTP request failed after 3 attempts (Failed to perform, curl: (7) Failed to connect to m.avito.ru:80 after 29 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.): https://m.avito.ru/moscow?q=%D0%B6%D0%B5%D1%81%D1%82%D0%BA%D0%B8%D0%B9+%D0%B4%D0%B8%D1%81%D0%BA+5tb+moscow&pmax=5000
+2026-12-04 04:39:07,581 - WARNING - Error fetching search page 1 attempt 3/3: HTTP request failed after 3 attempts (Failed to perform, curl: (7) Failed to connect to m.avito.ru:80 after 18 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.): https://m.avito.ru/moscow?q=%D0%B6%D0%B5%D1%81%D1%82%D0%BA%D0%B8%D0%B9+%D0%B4%D0%B8%D1%81%D0%BA+5tb+moscow&pmax=5000
+2026-12-04 04:39:07,582 - INFO - SDK found 0 items
+2026-12-04 04:39:07,583 - INFO - Saved 1 results to /data/data/com.termux/files/home/avitohdd/hdd_avito.json

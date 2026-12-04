@@ -1,0 +1,50 @@
+[
+  {
+    "title": "6TB жёсткий диск (описание)",
+    "price": 1090.0,
+    "url": "https://www.avito.ru/rostov-na-donu/tovary_dlya_kompyutera/6tb_zhestkiy_disk_opisanie_4231565327",
+    "size_gb": 6000.0,
+    "size_tb": 6.0,
+    "description": ""
+  },
+  {
+    "title": "HDD 6Tb, 1 Tb, WDPurple, HPE",
+    "price": 1650.0,
+    "url": "https://www.avito.ru/ryazan/tovary_dlya_kompyutera/hdd_6tb_1_tb_wdpurple_hpe_4400322153",
+    "size_gb": 6000.0,
+    "size_tb": 6.0,
+    "description": ""
+  },
+  {
+    "title": "Жёсткий диск Seagate skyhawk 8TB",
+    "price": 2500.0,
+    "url": "https://www.avito.ru/volgograd/tovary_dlya_kompyutera/zhestkiy_disk_seagate_skyhawk_8tb_2237098125",
+    "size_gb": 8000.0,
+    "size_tb": 8.0,
+    "description": ""
+  },
+  {
+    "title": "HDD 8 tb нерабочий",
+    "price": 300.0,
+    "url": "https://www.avito.ru/gubkin/tovary_dlya_kompyutera/hdd_8_tb_nerabochiy_2711483245",
+    "size_gb": 8000.0,
+    "size_tb": 8.0,
+    "description": ""
+  },
+  {
+    "title": "Корпус для HDD 3,5 usb 3.0 (до 16tb)",
+    "price": 5000.0,
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/korpus_dlya_hdd_35_usb_3.0_do_16tb_3179163122",
+    "size_gb": 16000.0,
+    "size_tb": 16.0,
+    "description": ""
+  },
+  {
+    "title": "Лоток HDD Caddy 20TB SAS",
+    "price": 200.0,
+    "url": "https://www.avito.ru/moskva/tovary_dlya_kompyutera/lotok_hdd_caddy_20tb_sas_8226129255",
+    "size_gb": 20000.0,
+    "size_tb": 20.0,
+    "description": ""
+  }
+]
